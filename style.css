@@ -1,0 +1,118 @@
+.boxed {
+    width: 200px;
+    height: 200px;
+    background-image: linear-gradient(to left bottom, #00aefd 20%,  pink 70%);
+    /* 
+    direction : to right, to left: to bottom: to top: ...to right bottom, to left bottom, top left bottom, to left top, to right top
+     độ là 120 deg
+     màu thứ nhất là color1 , color2 
+    */
+    cursor: pointer;
+    /*vẫn chiếm diện tích , có thể nhấn vô được*/
+    
+    opacity: 0;
+    /*vẫn chiếm diện tích , không thể nhấn vô được*/
+    visibility: hidden;
+    /*không chiếm diện tích cũng không nhấn vô được*/
+    display: none;
+}
+.title {
+    font-weight: bold;
+    font-size: 30px;
+    
+    /*phối 2 màu với nhau*/
+    background-image: linear-gradient(to right bottom, #ff0000d2 , #ffa400);
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 30px;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    
+} 
+.background {
+    width: 100vw; height: 100vh;
+    background-image: linear-gradient(
+        to right bottom, 
+        hsla(0, 100%, 50%, 0.557) , 
+        hsla(39, 100%, 50%, 0.747)) ,
+        url("https://images.unsplash.com/photo-1758565811430-3423f31396f9?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+}
+.shadow {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    margin: 50px auto;
+    box-shadow:  inset 5px 0px 15px 5px  pink;
+    /*box-shadow: lần lược là X Y blur(mờ) scale(tỷ lệ) color(màu) */
+    text-shadow: 5px;
+}
+.shadow-text {
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 1px 2px 5px brown;
+}
+.transition {
+    width: 200px;height: 200px;
+    background-color: orange;
+    transition: background-color 1s linear;
+    
+}
+.transition:hover {
+    background-color: pink;
+    color: white;
+}
+.text {
+    display: inline-block;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to left , pink , orange);
+}
+.button {
+    display: inline-block;
+    width: 100px;
+    height: 30px;
+    background-image: linear-gradient(to right , green ,blue);
+    text-align: center;
+    padding-top: 7px;
+    color: white;
+    border-radius: 6px;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px hsla(300, 51%, 45%, 0.737);
+    margin-left: 10px;
+    padding-top: 10sspx;
+}
+.button-sky {
+    
+    background-image: linear-gradient(to right , rgb(51, 177, 197) ,rgb(167, 41, 134));
+    margin-left: 50px;
+}
+.button-purple {
+    margin-left: 50px;
+    background-image: linear-gradient(to right , rgb(164, 195, 42) ,rgb(206, 88, 24));
+    
+}
+.button-yellow {
+    
+    background-image: linear-gradient(to right , rgb(203, 250, 34) ,rgb(22, 217, 211));
+    margin-left: 50px;
+    margin-top: 40px;
+}
+.button-orange {
+    background-image: linear-gradient(to right , rgb(203, 250, 34) ,rgb(22, 217, 211));
+    margin-left: 235px;
+    margin-top: 40px;
+    
+}
+.button-brown {
+    background-image: linear-gradient(to right , rgb(42, 45, 65) ,rgb(22, 217, 211));
+    margin-left: 50px;
+    margin-top: 40px;
+
+}
+
