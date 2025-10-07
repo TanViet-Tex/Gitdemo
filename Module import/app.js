@@ -1,5 +1,3 @@
-import { mathh, Pi, c } from "./export/math.js";
-
-console.log(mathh(2, 4));  // 6
-console.log(c);            // 13.14
-console.log(Pi);           // 3.14
+import { myvar, Myfunction } from "./export/math.js";
+console.log(myvar);
+console.log(Myfunction);
